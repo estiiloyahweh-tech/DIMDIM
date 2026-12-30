@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DIMDIM — moda infantil unissex dos 6 meses aos 9 anos.">
+  <title>DIMDIM | Moda infantil</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">MODA INFANTIL COM PERSONALIDADE ✦ DO 6 MESES AOS 9 ANOS</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="DIMDIM início">DIMDIM<span>✳</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#novidades">Novidades</a><a href="#colecao">Coleção</a><a href="#sobre">A DIMDIM</a>
+    </nav>
+    <button class="cart-button" id="open-cart" aria-label="Abrir carrinho">Sacola <b id="cart-count">0</b></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">PEQUENOS ESTILOS. GRANDES PERSONALIDADES.</p>
+        <h1>Vestir a infância<br><em>é uma aventura.</em></h1>
+        <p>Peças cheias de cor, conforto e personalidade para acompanhar cada descoberta.</p>
+        <a class="primary-button" href="#novidades">Descobrir a coleção <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-label="Composição colorida da DIMDIM">
+        <span class="shape shape-pink">D</span><span class="shape shape-orange">!</span>
+        <span class="shape shape-blue">I</span><span class="shape shape-green">M</span>
+        <div class="hero-note">cor pra<br>brincar<br>de ser ✳</div>
+      </div>
+    </section>
+
+    <section class="category-strip" id="colecao">
+      <a href="#novidades">CONJUNTOS <span>↗</span></a>
+      <a href="#novidades">CAMISETAS <span>↗</span></a>
+      <a href="#novidades">SHORTS & CALÇAS <span>↗</span></a>
+      <a href="#novidades">BEBÊS <span>↗</span></a>
+    </section>
+
+    <section class="products-section" id="novidades">
+      <div class="section-heading"><div><p class="eyebrow">ESCOLHIDOS A DEDO</p><h2>Novidades <em>DIMDIM</em></h2></div><p>Conforto para brincar.<br>Estilo para todo dia.</p></div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="about" id="sobre"><span class="about-star">✳</span><p class="eyebrow">OI, SOMOS A DIMDIM!</p><h2>Infância combina<br>com <em>cor e liberdade.</em></h2><p>Uma loja infantil unissex com peças para crianças de 6 meses a 9 anos.</p></section>
+  </main>
+
+  <footer><a class="brand" href="#">DIMDIM<span>✳</span></a><p>Pequenos estilos. Grandes personalidades.</p><small>© 2026 DIMDIM. Todos os direitos reservados.</small></footer>
+
+  <div class="drawer-backdrop" id="backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrinho" aria-hidden="true">
+    <div class="drawer-heading"><h2>Sua sacola</h2><button id="close-cart" aria-label="Fechar carrinho">×</button></div>
+    <div id="cart-items" class="cart-items"><p class="empty-cart">Sua sacola está esperando por novidades!</p></div>
+    <div class="cart-total"><span>Subtotal</span><strong id="cart-total">R$ 0,00</strong></div>
+    <button class="primary-button checkout-button" id="checkout">Continuar para o checkout</button>
+    <p class="fine-print">Demonstração visual: pagamentos reais ainda precisam de integração com um intermediador.</p>
+  </aside>
+
+  <dialog id="checkout-dialog">
+    <form method="dialog" class="checkout-form" id="checkout-form">
+      <button class="dialog-close" aria-label="Fechar">×</button>
+      <p class="eyebrow">QUASE LÁ!</p><h2>Finalizar pedido</h2>
+      <label>Nome completo<input required name="name" autocomplete="name" placeholder="Seu nome"></label>
+      <label>E-mail<input required type="email" name="email" autocomplete="email" placeholder="voce@email.com"></label>
+      <label>Telefone<input required name="phone" autocomplete="tel" placeholder="(00) 00000-0000"></label>
+      <label>Endereço de entrega<input required name="address" autocomplete="street-address" placeholder="Rua, número, bairro, cidade"></label>
+      <label>Forma de pagamento<select name="payment" required><option value="">Selecione</option><option>Pix</option><option>Cartão de crédito</option></select></label>
+      <button class="primary-button" type="submit">Enviar pedido de demonstração</button>
+      <p class="fine-print">Este protótipo não cobra pagamentos nem registra pedidos em um servidor.</p>
+    </form>
+  </dialog>
+</body>
+</html>
